@@ -4,7 +4,7 @@ Scaffold stub Consolidated into SigmaOS-appimage (stub removal 2026-12-08)
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-appimage-tools`
 - **Maturity:** Implemented
 - **Language:** rust
 
